@@ -1,5 +1,5 @@
 // Always tries the newest version first; the saved copy is only for when there is no internet.
-const C = 'parliamo', CORE = ["./", "style.css", "bridge.js", "icon.svg", "manifest.webmanifest", "js/1.js", "js/2.js"];
+const C = 'parliamo', CORE = ["./", "style.css", "bridge.js", "icon.svg", "manifest.webmanifest", "js/1.js", "js/2.js", "js/3.js", "js/4.js"];
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(CORE)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {
